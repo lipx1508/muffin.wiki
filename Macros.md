@@ -7,7 +7,8 @@ Builds a version.
 Muffin core version numbers.
 
 ## ``MUFFIN_BACKEND_*``
-Represents a backend.
+Represents a rendering backend, currently it only supports SDL2 (``MUFFIN_BACKEND_SDL2``). \
+I will add more backends soon.
 
 # Input
 
