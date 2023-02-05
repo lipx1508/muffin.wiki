@@ -35,7 +35,7 @@ Polls events and checks if the window should be kept open.
 ## Example
 ```cpp
 while (muffin::poll()) {
-    muffin::update();
+    // ...
 }
 ```
 
@@ -47,6 +47,7 @@ Updates window backends, suitable for using inside a loop.
 ## Example
 ```cpp
 while (muffin::poll()) {
+    // ...
     muffin::update();
 }
 ```
