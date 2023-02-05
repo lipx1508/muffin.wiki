@@ -1,8 +1,7 @@
 # Input
 
-***
-
 ## Keyboard
+
 ### muffin::input::keyboard(unsigned int key)
 Checks if there is input in the key specified, using ``MUFFIN_KEY_*`` macros or a scancode, example:
 ```cpp
