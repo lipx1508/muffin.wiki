@@ -1,33 +1,31 @@
-# Input
+# ``muffin::input::keyboard()``
 
-## ``muffin::input::keyboard()``
-
-### Description
+## Description
 Checks if there is input in the key specified, using ``MUFFIN_KEY_*`` macros or a scancode
 
-### Example
+## Example
 ```cpp
 bool pressed = muffin::input::keyboard(MUFFIN_KEY_SPACE); // Will become true if space is pressed
 ```
 
-### Arguments 
+## Arguments 
 * unsigned int
 
-### Returns
+## Returns
 * bool
 
-## ``muffin::input::keyboardevent()``
+# ``muffin::input::keyboardevent()``
 
-### Description
+## Description
 The same thing as ``muffin::input::keyboard``, but the checking is done with key events (suitable for menus, etc).
 
-### Example
+## Example
 ```cpp
 bool pressed = muffin::input::keyboardevent(MUFFIN_KEY_SPACE); // Will become true if space is pressed
 ```
 
-### Arguments 
+## Arguments 
 * unsigned int
 
-### Returns
+## Returns
 * bool
