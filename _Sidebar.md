@@ -3,7 +3,6 @@
 ***
 
 ## API
----
-* Input
-* Graphics
-* Audio
+* [Input](Input)
+* [Graphics](Graphics)
+* [Audio](Audio)
