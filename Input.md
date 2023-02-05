@@ -16,7 +16,7 @@ bool pressed = muffin::input::keyboard(MUFFIN_KEY_SPACE); // Will become true if
 ### Returns
 * bool
 
-## ``muffin::input::keyboardevent(unsigned int key)``
+## ``muffin::input::keyboardevent()``
 
 ### Description
 The same thing as ``muffin::input::keyboard``, but the checking is done with key events (suitable for menus, etc).
