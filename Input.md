@@ -5,7 +5,7 @@ Checks if the controller at the specified port is connected, and then loads it's
 
 ## Example
 ```cpp
-muffin::input::loadjoystick(0); // Will become true if the first controller is connected
+bool connected = muffin::input::loadjoystick(0); // Will become true if the first controller is connected
 ```
 
 ## Arguments
@@ -21,10 +21,11 @@ Checks if there is input in the joystick button specified, using button ID numbe
 
 ## Example
 ```cpp
-bool pressed = muffin::input::keyboard(1); // Will become true if the button 0 is pressed on the controller
+bool pressed = muffin::input::joystick(0, 1); // Will become true if the button 0 is pressed on the first controller
 ```
 
 ## Arguments
+* ``unsigned int``
 * ``unsigned int``
 
 ## Returns
