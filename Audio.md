@@ -50,8 +50,55 @@ Plays a music. Please note that this only needs to be called one single time!
 
 ## Example
 ```cpp
-muffin::audio::playmusic(0); // Plays the music with ID 0
+muffin::audio::playmusic(0, false); // Plays the music with ID 0, without loop
 ```
 
 ## Arguments
 * ``unsigned int``
+* ``bool``
+
+# ``muffin::audio::pauseaudio()``
+
+## Description
+Pauses the current audios.
+
+# ``muffin::audio::pausemusic()``
+
+## Description
+Pauses the current music.
+
+# ``muffin::audio::resumeaudio()``
+
+## Description
+Resumes the current audio.
+
+# ``muffin::audio::resumemusic()``
+
+## Description
+Resumes the current music.
+
+# ``muffin::audio::volumeaudio()``
+
+## Description
+Sets the audios volume.
+
+## Example
+```cpp
+muffin::audio::volumeaudio(50); // Sets volume to 50 (max. 128)
+```
+
+## Arguments
+* ``unsigned char``
+
+# ``muffin::audio::volumemusic()``
+
+## Description
+Sets the musics volume.
+
+## Example
+```cpp
+muffin::audio::volumemusic(50); // Sets volume to 50 (max. 128)
+```
+
+## Arguments
+* ``unsigned char``
